@@ -17,9 +17,7 @@ export default function Hero() {
             que não <em>esquece</em>.
           </h1>
           <p className="hero__sub">
-            Desenhamos e construímos aplicações móveis, APIs e integrações de
-            pagamento pensadas para as condições reais do mercado moçambicano —
-            da cobertura instável da EDM à rede M-Pesa.
+            Desenhamos e construímos aplicações móveise e APIs pensadas para as condições reais do mercado moçambicano.
           </p>
           <div className="hero__actions">
             <a href="#trabalho" className="btn btn--primary">

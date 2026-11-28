@@ -34,17 +34,17 @@ const ITEMS = [
       </svg>
     ),
   },
-  {
-    title: "Pagamentos",
-    description:
-      "Integração directa com M-Pesa e gateways locais, confirmação automática por email e conciliação de subscrições sem intervenção manual.",
-    icon: (
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <rect x="2" y="6" width="20" height="13" rx="2" stroke="currentColor" strokeWidth="1.6" />
-        <line x1="2" y1="10" x2="22" y2="10" stroke="currentColor" strokeWidth="1.6" />
-      </svg>
-    ),
-  },
+  // {
+  //   title: "Pagamentos",
+  //   description:
+  //     "Integração directa com M-Pesa e gateways locais, confirmação automática por email e conciliação de subscrições sem intervenção manual.",
+  //   icon: (
+  //     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  //       <rect x="2" y="6" width="20" height="13" rx="2" stroke="currentColor" strokeWidth="1.6" />
+  //       <line x1="2" y1="10" x2="22" y2="10" stroke="currentColor" strokeWidth="1.6" />
+  //     </svg>
+  //   ),
+  // },
 ];
 
 export default function Capabilities() {

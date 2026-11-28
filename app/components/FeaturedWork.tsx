@@ -8,19 +8,18 @@ export default function FeaturedWork() {
         <div className="work__copy">
           <h2>CarroNaMão</h2>
           <p>
-            Mercado de automóveis para Moçambique, com pesquisa por
-            província, subscrições para vendedores e upload de fotos
-            optimizado para ligações lentas. Pagamentos processados via
-            M-Pesa, do anúncio à confirmação.
+            Procuras um veículo para começar ou continuar a trabalhar 
+            como motorista de aplicativo? Ou 
+            tens um veículo disponível e queres 
+            encontrar um motorista interessado? O CarroNaMão foi criado para aproximar essas duas partes de forma simples, prática e organizada.
           </p>
           <ul className="work__tags">
             <li>React Native</li>
             <li>Expo</li>
             <li>Supabase</li>
-            <li>M-Pesa</li>
           </ul>
           <div className="work__links">
-            <Link href="/carronamao/termos">Termos e condições →</Link>
+            <Link href="https://carronamao.ndlovutechsolutions.com" target="blank">Saber mais →</Link>
           </div>
         </div>
 

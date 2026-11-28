@@ -13,7 +13,7 @@ export default function Footer() {
       </div>
 
       <nav className="footer__links">
-        <Link href="/carronamao/termos">Termos do CarroNaMão</Link>
+        <Link href="https://carronamao.ndlovutechsolutions.com" target="blank"> Saber mais sobre CarroNaMão</Link>
         <a href="mailto:contacto@ndlovutechsolutions.com">Contacto</a>
       </nav>
     </footer>

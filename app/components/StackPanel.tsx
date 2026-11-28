@@ -1,8 +1,7 @@
 const STACK = [
   ["React Native / Expo", "Camada de aplicação"],
   ["Supabase — Postgres + Realtime", "Dados e autenticação"],
-  ["Next.js on Vercel", "Gateway de API"],
-  ["M-Pesa Gateway", "Processamento de pagamentos"],
+  ["Next.js on Vercel", "Hospedagem de API"],
 ];
 
 export default function StackPanel() {
