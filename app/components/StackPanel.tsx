@@ -8,7 +8,8 @@ const STACK = [
 export default function StackPanel() {
   return (
     <section className="section" id="stack">
-      <p className="section__eyebrow">Stack em produção</p>
+      <p className="section__eyebrow">{"// stack em produção"}</p>
+      <h2 className="section__title">As ferramentas por trás de cada entrega</h2>
       <div className="stack__panel">
         {STACK.map(([name, note], i) => (
           <div className="stack__row" key={name}>

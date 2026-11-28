@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import Capabilities from "./components/Capabilities";
 import StackPanel from "./components/StackPanel";
 import FeaturedWork from "./components/FeaturedWork";
+import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
       <Capabilities />
       <StackPanel />
       <FeaturedWork />
+      <Contact />
       <Footer />
     </>
   );

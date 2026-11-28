@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
+import { Space_Grotesk, IBM_Plex_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -16,15 +16,15 @@ const plexSans = IBM_Plex_Sans({
   display: "swap",
 });
 
-const plexMono = IBM_Plex_Mono({
+const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
-  weight: ["400", "500"],
+  weight: ["500", "800"],
   variable: "--font-mono",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Ndlovu Digital — Infra-estrutura digital para Moçambique",
+  title: "ndlovu tech solutions — Infra-estrutura digital para Moçambique",
   description:
     "Aplicações móveis, APIs e integrações de pagamento construídas para o mercado moçambicano. Criadores do CarroNaMão.",
   metadataBase: new URL("https://ndlovutechsolutions.com"),
@@ -72,7 +72,7 @@ export default function RootLayout({
   return (
     <html lang="pt">
       <body
-        className={`${spaceGrotesk.variable} ${plexSans.variable} ${plexMono.variable}`}
+        className={`${spaceGrotesk.variable} ${plexSans.variable} ${jetbrainsMono.variable}`}
       >
         {children}
       </body>

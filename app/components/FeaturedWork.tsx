@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function FeaturedWork() {
   return (
     <section className="section work" id="trabalho">
-      <p className="section__eyebrow">Trabalho em destaque</p>
+      <p className="section__eyebrow">{"// trabalho em destaque"}</p>
       <div className="work__row">
         <div className="work__copy">
           <h2>CarroNaMão</h2>
@@ -26,7 +26,9 @@ export default function FeaturedWork() {
 
         <div className="work__mock" aria-hidden="true">
           <div className="phone">
-            <div className="phone__bar" />
+            <div className="phone__brand">
+              CarroNa<em>Mão</em>
+            </div>
             <div className="phone__search" />
             <div className="phone__card">
               <div className="phone__thumb" />
